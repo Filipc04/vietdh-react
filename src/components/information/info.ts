@@ -1,7 +1,7 @@
 import type { RestaurantInfo } from './types';
 
 export const InfoObject: RestaurantInfo = {
-	openingHours: '11:00-15:00 (24 & 25 dec, 31 dec & 01 2027: STÄNGT)',
+	openingHours: 'Vi har öppet igen f.o.m den 07 jan 2027',
 	address: 'Pilefeltsgatan 60, 302 50 Halmstad',
 	phoneNumber: '073-523 28 51',
 };
